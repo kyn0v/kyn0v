@@ -1,3 +1,5 @@
+Hello there. I'm Jian 👋
+
 I build search services for Microsoft 365 and explore how coding agents fit into everyday engineering.
 
 Outside work, I play guitar, record a podcast, and film moments from everyday life.
