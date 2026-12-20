@@ -1,6 +1,4 @@
-# Jian Yang
-
-I build search services for Microsoft 365 and write about [agentic engineering](https://www.zhihu.com/question/2016648624256340425/answer/2057265517468062771).
+I build search services for Microsoft 365 and explore how [coding agents](https://www.zhihu.com/question/2016648624256340425/answer/2057265517468062771) fit into everyday engineering.
 
 Outside work, I play guitar, record a podcast, and film moments from everyday life.
 
